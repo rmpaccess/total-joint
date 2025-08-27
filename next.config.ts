@@ -1,5 +1,4 @@
 import type { NextConfig } from "next";
-import { securityHeaders } from './src/lib/security/headers'
 
 const nextConfig: NextConfig = {
   // Performance optimizations
@@ -28,8 +27,29 @@ const nextConfig: NextConfig = {
 
   // Security headers
   async headers() {
-    const headerConfig = securityHeaders.generateNextJSMiddleware()
-    return headerConfig.headers
+    return [
+      {
+        source: '/(.*)',
+        headers: [
+          {
+            key: 'X-Content-Type-Options',
+            value: 'nosniff',
+          },
+          {
+            key: 'X-Frame-Options',
+            value: 'SAMEORIGIN',
+          },
+          {
+            key: 'X-XSS-Protection',
+            value: '1; mode=block',
+          },
+          {
+            key: 'Referrer-Policy',
+            value: 'strict-origin-when-cross-origin',
+          },
+        ],
+      },
+    ]
   },
 
   // Environment variables validation
@@ -61,22 +81,7 @@ const nextConfig: NextConfig = {
     return config
   },
 
-  // Experimental features
-  experimental: {
-    // Enable app directory
-    appDir: true,
-    // Server components
-    serverComponents: true,
-    // Turbo features
-    turbo: {
-      rules: {
-        '*.svg': {
-          loaders: ['@svgr/webpack'],
-          as: '*.js',
-        },
-      },
-    },
-  },
+  // Remove experimental section as it's no longer needed in Next.js 14+
 
   // Redirects for SEO and security
   async redirects() {
