@@ -1,0 +1,180 @@
+{
+  "navigation": {
+    "conditions": "Condiciones",
+    "treatments": "Tratamientos", 
+    "providers": "Proveedores",
+    "locations": "Ubicaciones",
+    "diagnosticQuiz": "Evaluación de Síntomas",
+    "ptRehab": "Fisioterapia/Rehabilitación",
+    "imaging": "Imagenología",
+    "patientResources": "Recursos para Pacientes",
+    "insurance": "Seguros y Precios",
+    "about": "Acerca de",
+    "spanish": "English"
+  },
+  "hero": {
+    "headline": "Alivio en la Misma Semana para el Dolor Articular en DFW",
+    "subheadline": "Especialistas ortopédicos con entrenamiento de fellowship que brindan atención experta para condiciones de rodilla, hombro, cadera, codo, mano/muñeca y pie/tobillo con un enfoque conservador primero.",
+    "bookAppointment": "Reservar Cita",
+    "call": "Llamar {phone}",
+    "patientRating": "4.9/5 Calificación de Pacientes",
+    "hipaaCompliant": "Cumple con HIPAA",
+    "locations": "{count} Ubicaciones en DFW"
+  },
+  "conditions": {
+    "title": "Atención Especializada para Todas las Condiciones Articulares",
+    "subtitle": "Nuestros especialistas con entrenamiento de fellowship proporcionan tratamiento integral para todas las condiciones articulares principales con resultados comprobados.",
+    "knee": {
+      "title": "Condiciones de Rodilla",
+      "description": "Artritis, desgarros de menisco, lesiones de LCA, dolor patelofemoral",
+      "conditions": ["Artritis de Rodilla", "Desgarro de Menisco", "Lesiones LCA/LCP", "Dolor Patelofemoral"]
+    },
+    "shoulder": {
+      "title": "Condiciones del Hombro",
+      "description": "Manguito rotador, desgarros de labrum, pinzamiento, inestabilidad", 
+      "conditions": ["Desgarro del Manguito Rotador", "Desgarro Labral", "Pinzamiento del Hombro", "Inestabilidad"]
+    },
+    "hip": {
+      "title": "Condiciones de Cadera",
+      "description": "Artritis de cadera, desgarros labrum, FAI, bursitis",
+      "conditions": ["Artritis de Cadera", "Desgarro Labral/FAI", "Bursitis de Cadera", "Tendinopatía de Cadera"]
+    },
+    "elbow": {
+      "title": "Condiciones del Codo", 
+      "description": "Codo de tenista, codo de golfista, lesiones UCL",
+      "conditions": ["Codo de Tenista", "Codo de Golfista", "Esguince UCL", "Bursitis del Codo"]
+    },
+    "handWrist": {
+      "title": "Mano y Muñeca",
+      "description": "Túnel carpiano, dedo en gatillo, desgarros TFCC, De Quervain",
+      "conditions": ["Túnel Carpiano", "Dedo en Gatillo", "Desgarro TFCC", "De Quervain"]
+    },
+    "footAnkle": {
+      "title": "Pie y Tobillo",
+      "description": "Esguinces, lesiones de Aquiles, fascitis plantar, artritis",
+      "conditions": ["Esguince de Tobillo", "Tendinitis de Aquiles", "Fascitis Plantar", "Artritis de Tobillo"]
+    },
+    "learnMore": "Saber Más"
+  },
+  "treatment": {
+    "title": "Enfoque de Tratamiento Conservador Primero",
+    "subtitle": "Creemos en explorar todas las opciones conservadoras antes de la cirugía, asegurándonos de que reciba la atención más apropiada para su condición.",
+    "steps": {
+      "selfCare": {
+        "title": "Autocuidado y Fisioterapia",
+        "description": "Opciones de tratamiento conservador"
+      },
+      "injections": {
+        "title": "Inyecciones",
+        "description": "Alivio dirigido del dolor"
+      },
+      "minimally": {
+        "title": "Mínimamente Invasivo",
+        "description": "Procedimientos artroscópicos"
+      },
+      "replacement": {
+        "title": "Reemplazo Articular",
+        "description": "Cuando falla el cuidado conservador"
+      }
+    }
+  },
+  "stats": {
+    "experience": "Años de Experiencia",
+    "patients": "Pacientes Tratados",
+    "locations": "Ubicaciones DFW", 
+    "rating": "Calificación del Paciente"
+  },
+  "cta": {
+    "title": "¿Listo para Volver a lo que Amas?",
+    "subtitle": "No dejes que el dolor articular te detenga. Programa tu consulta hoy y da el primer paso hacia una vida sin dolor.",
+    "scheduleOnline": "Programar en Línea",
+    "callNow": "Llamar Ahora",
+    "insurance": "Se aceptan la mayoría de planes de seguro • Citas disponibles la misma semana",
+    "multilingual": "We speak English • Cumple con HIPAA"
+  },
+  "forms": {
+    "firstName": "Nombre",
+    "lastName": "Apellido",
+    "email": "Correo Electrónico", 
+    "phone": "Número de Teléfono",
+    "condition": "Condición",
+    "message": "Mensaje",
+    "location": "Ubicación Preferida",
+    "hipaaConsent": "Consiento a la comunicación que cumple con HIPAA",
+    "marketingConsent": "Acepto recibir comunicaciones de marketing",
+    "submit": "Enviar",
+    "required": "Requerido",
+    "optional": "Opcional"
+  },
+  "locations": {
+    "title": "15 Ubicaciones Convenientes en DFW",
+    "subtitle": "Atención ortopédica experta cerca de usted. Especialistas certificados, citas la misma semana y todos los seguros principales aceptados.",
+    "findLocation": "Encuentre su Ubicación",
+    "allLocations": "Todas las Ubicaciones",
+    "hoursOfOperation": "Horarios de Atención",
+    "servicesAvailable": "Servicios Disponibles",
+    "parkingAccessibility": "Estacionamiento y Accesibilidad", 
+    "insuranceAccepted": "Seguros Aceptados",
+    "areaInformation": "Información del Área",
+    "ourSpecialists": "Nuestros Especialistas",
+    "scheduleConsultation": "Programe su Consulta",
+    "getDirections": "Cómo Llegar",
+    "callNow": "Llamar Ahora",
+    "verifyInsurance": "Verificar Seguro",
+    "freeParking": "Estacionamiento gratuito",
+    "valetService": "Servicio de valet",
+    "handicapSpaces": "espacios accesibles",
+    "coveredParking": "Estacionamiento cubierto",
+    "wheelchairAccessible": "Accesible en silla de ruedas",
+    "accessibleRestrooms": "Baños accesibles",
+    "elevatorAccess": "Acceso por ascensor",
+    "automaticDoors": "Puertas automáticas", 
+    "hearingLoop": "Sistema de audio asistido",
+    "largePrintMaterials": "Materiales en letra grande",
+    "nearbyLandmarks": "Lugares Cercanos",
+    "transportation": "Transporte",
+    "dining": "Restaurantes",
+    "patientRating": "Calificación Pacientes",
+    "specialists": "Especialistas",
+    "urgentResponse": "Respuesta Urgente", 
+    "hipaaCompliant": "Cumple HIPAA",
+    "readyToStart": "¿Listo para Comenzar su Recuperación?",
+    "findConvenient": "Encuentre la ubicación más conveniente y programe su consulta hoy mismo.",
+    "scheduleOnline": "Programar en Línea",
+    "regions": {
+      "northDallas": "Dallas Norte",
+      "eastDallas": "Dallas Este",
+      "westDallas": "Dallas Oeste",
+      "tarrantCounty": "Condado de Tarrant"
+    },
+    "hours": {
+      "mondayFriday": "Lunes - Viernes:",
+      "saturday": "Sábado:",
+      "sunday": "Domingo:",
+      "closed": "Cerrado"
+    },
+    "services": {
+      "knee": "Rodilla",
+      "shoulder": "Hombro",
+      "hip": "Cadera", 
+      "elbow": "Codo",
+      "handWrist": "Mano y Muñeca",
+      "footAnkle": "Pie y Tobillo",
+      "jointReplacement": "Reemplazo Articular",
+      "sportsMedicine": "Medicina Deportiva",
+      "imaging": "Imagenología",
+      "physicalTherapy": "Fisioterapia",
+      "urgentCare": "Atención Urgente"
+    }
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Ocurrió un error",
+    "success": "Éxito",
+    "cancel": "Cancelar", 
+    "continue": "Continuar",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "finish": "Finalizar"
+  }
+}

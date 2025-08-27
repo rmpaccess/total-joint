@@ -1,0 +1,180 @@
+{
+  "navigation": {
+    "conditions": "Conditions",
+    "treatments": "Treatments",
+    "providers": "Providers",
+    "locations": "Locations",
+    "diagnosticQuiz": "Symptom Assessment",
+    "ptRehab": "PT/Rehab",
+    "imaging": "Imaging",
+    "patientResources": "Patient Resources",
+    "insurance": "Insurance & Pricing",
+    "about": "About",
+    "spanish": "Español"
+  },
+  "hero": {
+    "headline": "Same-Week Relief for Joint Pain Across DFW",
+    "subheadline": "Fellowship-trained orthopedic specialists providing expert care for knee, shoulder, hip, elbow, hand/wrist, and foot/ankle conditions with a conservative-first approach.",
+    "bookAppointment": "Book Appointment",
+    "call": "Call {phone}",
+    "patientRating": "4.9/5 Patient Rating",
+    "hipaaCompliant": "HIPAA Compliant",
+    "locations": "{count} DFW Locations"
+  },
+  "conditions": {
+    "title": "Expert Care for All Joint Conditions",
+    "subtitle": "Our fellowship-trained specialists provide comprehensive treatment for all major joint conditions with proven outcomes.",
+    "knee": {
+      "title": "Knee Conditions",
+      "description": "Arthritis, meniscus tears, ACL injuries, patellofemoral pain",
+      "conditions": ["Knee Arthritis", "Meniscus Tear", "ACL/PCL Injuries", "Patellofemoral Pain"]
+    },
+    "shoulder": {
+      "title": "Shoulder Conditions", 
+      "description": "Rotator cuff, labrum tears, impingement, instability",
+      "conditions": ["Rotator Cuff Tear", "Labral Tear", "Shoulder Impingement", "Instability"]
+    },
+    "hip": {
+      "title": "Hip Conditions",
+      "description": "Hip arthritis, labral tears, FAI, bursitis", 
+      "conditions": ["Hip Arthritis", "Labral Tear/FAI", "Hip Bursitis", "Hip Tendinopathy"]
+    },
+    "elbow": {
+      "title": "Elbow Conditions",
+      "description": "Tennis elbow, golfer elbow, UCL injuries",
+      "conditions": ["Tennis Elbow", "Golfer Elbow", "UCL Sprain", "Elbow Bursitis"]
+    },
+    "handWrist": {
+      "title": "Hand & Wrist",
+      "description": "Carpal tunnel, trigger finger, TFCC tears, De Quervain",
+      "conditions": ["Carpal Tunnel", "Trigger Finger", "TFCC Tear", "De Quervain's"]
+    },
+    "footAnkle": {
+      "title": "Foot & Ankle", 
+      "description": "Sprains, Achilles injuries, plantar fasciitis, arthritis",
+      "conditions": ["Ankle Sprain", "Achilles Tendinitis", "Plantar Fasciitis", "Ankle Arthritis"]
+    },
+    "learnMore": "Learn More"
+  },
+  "treatment": {
+    "title": "Conservative-First Treatment Approach",
+    "subtitle": "We believe in exploring all conservative options before surgery, ensuring you receive the most appropriate care for your condition.",
+    "steps": {
+      "selfCare": {
+        "title": "Self-Care & PT",
+        "description": "Conservative treatment options"
+      },
+      "injections": {
+        "title": "Injections", 
+        "description": "Targeted pain relief"
+      },
+      "minimally": {
+        "title": "Minimally Invasive",
+        "description": "Arthroscopic procedures"
+      },
+      "replacement": {
+        "title": "Joint Replacement",
+        "description": "When conservative care fails"
+      }
+    }
+  },
+  "stats": {
+    "experience": "Years Experience",
+    "patients": "Patients Treated", 
+    "locations": "DFW Locations",
+    "rating": "Patient Rating"
+  },
+  "cta": {
+    "title": "Ready to Get Back to What You Love?",
+    "subtitle": "Don't let joint pain hold you back. Schedule your consultation today and take the first step toward pain-free living.",
+    "scheduleOnline": "Schedule Online",
+    "callNow": "Call Now",
+    "insurance": "Most insurance plans accepted • Same-week appointments available",
+    "multilingual": "Hablamos Español • HIPAA Compliant"
+  },
+  "forms": {
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "condition": "Condition",
+    "message": "Message",
+    "location": "Preferred Location",
+    "hipaaConsent": "I consent to HIPAA-compliant communication",
+    "marketingConsent": "I agree to receive marketing communications",
+    "submit": "Submit",
+    "required": "Required",
+    "optional": "Optional"
+  },
+  "locations": {
+    "title": "15 Convenient DFW Locations",
+    "subtitle": "Expert orthopedic care close to you. Board-certified specialists, same-week appointments, and all major insurance accepted.",
+    "findLocation": "Find Your Location",
+    "allLocations": "All Locations",
+    "hoursOfOperation": "Hours of Operation",
+    "servicesAvailable": "Services Available", 
+    "parkingAccessibility": "Parking & Accessibility",
+    "insuranceAccepted": "Insurance Accepted",
+    "areaInformation": "Area Information",
+    "ourSpecialists": "Our Specialists",
+    "scheduleConsultation": "Schedule Your Consultation",
+    "getDirections": "Get Directions",
+    "callNow": "Call Now",
+    "verifyInsurance": "Verify Insurance",
+    "freeParking": "Free parking",
+    "valetService": "Valet service", 
+    "handicapSpaces": "handicap spaces",
+    "coveredParking": "Covered parking",
+    "wheelchairAccessible": "Wheelchair accessible",
+    "accessibleRestrooms": "Accessible restrooms",
+    "elevatorAccess": "Elevator access",
+    "automaticDoors": "Automatic doors",
+    "hearingLoop": "Hearing loop system",
+    "largePrintMaterials": "Large print materials",
+    "nearbyLandmarks": "Nearby Landmarks",
+    "transportation": "Transportation",
+    "dining": "Dining",
+    "patientRating": "Patient Rating",
+    "specialists": "Specialists", 
+    "urgentResponse": "Urgent Response",
+    "hipaaCompliant": "HIPAA Compliant",
+    "readyToStart": "Ready to Start Your Recovery?",
+    "findConvenient": "Find your most convenient location and schedule your consultation today.",
+    "scheduleOnline": "Schedule Online",
+    "regions": {
+      "northDallas": "North Dallas",
+      "eastDallas": "East Dallas", 
+      "westDallas": "West Dallas",
+      "tarrantCounty": "Tarrant County"
+    },
+    "hours": {
+      "mondayFriday": "Monday - Friday:",
+      "saturday": "Saturday:",
+      "sunday": "Sunday:",
+      "closed": "Closed"
+    },
+    "services": {
+      "knee": "Knee",
+      "shoulder": "Shoulder", 
+      "hip": "Hip",
+      "elbow": "Elbow",
+      "handWrist": "Hand & Wrist",
+      "footAnkle": "Foot & Ankle",
+      "jointReplacement": "Joint Replacement",
+      "sportsMedicine": "Sports Medicine",
+      "imaging": "Imaging",
+      "physicalTherapy": "Physical Therapy",
+      "urgentCare": "Urgent Care"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "cancel": "Cancel",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "finish": "Finish"
+  }
+}
